@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//21deagosto2027//boda//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boda-marta-raul-20270821@21deagosto2027.com
+DTSTAMP:20261122T000000Z
+DTSTART:20270821T153000Z
+DTEND:20270822T020000Z
+SUMMARY:Boda de Marta y Raúl
+LOCATION:Parador de Baiona\, Baiona\, Pontevedra
+DESCRIPTION:16:30 Recogida autobús · 17:30 Ceremonia (Capilla Parador) ·
+  18:45 Cóctel · 21:00 Banquete · 00:00 Fiesta · 04:00 Vuelta en autob
+ ús.\nMás info: https://21deagosto2027.com
+URL:https://21deagosto2027.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boda de Marta y Raúl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
