@@ -131,7 +131,7 @@
   .faq p{font-weight:400;font-size:20px}
   .faq a{font-weight:600}
   .faq .acciones{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.7rem}
-  @media (max-width:600px){ .faq h3{font-size:1.08rem} .faq p{font-size:17px} .faq .lista{gap:1.6rem} }
+  @media (max-width:600px){ .faq{padding:3.2rem 0 3rem} .faq .mesa{margin-bottom:2rem} .faq h3,.faq p{font-size:clamp(16px,calc(5.5vw - 2.5px),22px)} .faq h3{letter-spacing:.02em} .faq .lista{gap:1.4rem} }
   .chip{display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid rgba(243,241,236,.75);color:var(--blanco);border-radius:999px;padding:.35rem 1rem;
         font-size:1.1rem;font-weight:500;text-decoration:none;background:transparent;font-family:inherit;cursor:pointer}
   .chip:hover{background:rgba(243,241,236,.15)}
@@ -160,7 +160,7 @@
   @media (max-width:520px){ .fila{grid-template-columns:1fr;gap:0} .fila.num{grid-template-columns:1fr 5rem;column-gap:.8rem;align-items:end}
     .fila.num label{white-space:nowrap;font-size:min(17px,4.4vw)} }
   @media (max-width:600px){
-    .rsvp{padding:3.5rem .9rem}
+    .rsvp{padding:2.4rem .9rem}
     .card{padding:1.4rem 1.1rem}
     .card .intro{font-size:17px;margin-bottom:1.3rem}
     .campo{margin-bottom:1rem}
